@@ -4,190 +4,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PRINCE SINGH | Official</title>
+<title>PRINCE TECH HUB</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #050505;
-  color: white;
-  font-family: Arial, sans-serif;
-  overflow-x: hidden;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  padding: 25px 8%;
-  align-items: center;
-  border-bottom: 1px solid #9b7935;
-}
-
-.logo {
-  color: #d8b45c;
-  font-size: 23px;
-  letter-spacing: 4px;
-  font-weight: bold;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 13px;
-}
-
-.hero {
-  min-height: 90vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 30px 15px;
-  background: radial-gradient(circle, #29200e, #050505 65%);
-}
-
-.hero small {
-  color: #d8b45c;
-  letter-spacing: 7px;
-  animation: fade 2s ease;
-}
-
-.hero h1 {
-  font-size: clamp(45px, 10vw, 100px);
-  color: #e5c77a;
-  letter-spacing: 5px;
-  margin: 25px 0;
-  text-shadow: 0 0 30px #b58b3b;
-  animation: appear 2s ease;
-}
-
-.hero p {
-  color: #aaa;
-  letter-spacing: 2px;
-  animation: fade 3s ease;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 35px;
-  padding: 15px 35px;
-  border: 1px solid #d8b45c;
-  color: #d8b45c;
-  text-decoration: none;
-  transition: .4s;
-}
-
-.btn:hover {
-  background: #d8b45c;
-  color: black;
-  box-shadow: 0 0 30px #d8b45c;
-}
-
-section {
-  padding: 90px 10%;
-  text-align: center;
-}
-
-h2 {
-  color: #d8b45c;
-  font-size: 35px;
-  margin-bottom: 25px;
-}
-
-.about {
-  color: #aaa;
-  line-height: 2;
-  max-width: 650px;
-  margin: auto;
-}
-
-.card {
-  margin: 25px auto;
-  max-width: 500px;
-  padding: 40px 20px;
-  border: 1px solid #55421d;
-  background: linear-gradient(145deg, #17130b, #080808);
-  transition: .5s;
-}
-
-.card:hover {
-  transform: perspective(700px) rotateY(5deg) translateY(-10px);
-  box-shadow: 0 0 35px #71551e;
-}
-
-footer {
-  padding: 30px;
-  text-align: center;
-  border-top: 1px solid #55421d;
-  color: #d8b45c;
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(60px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#050505;color:white;font-family:Arial,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;border-bottom:1px solid #9b7935;flex-wrap:wrap;gap:15px}
+.logo{color:#e5c77a;font-size:23px;letter-spacing:3px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px;font-size:13px}
+nav a:hover{color:#e5c77a}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px 15px;background:radial-gradient(circle,#29200e,#050505 70%)}
+.hero small{color:#d8b45c;letter-spacing:5px}
+.hero h1{font-size:clamp(40px,9vw,85px);color:#e5c77a;margin:25px 0;text-shadow:0 0 25px #b58b3b;animation:appear 2s}
+.hero p{color:#aaa;letter-spacing:2px;line-height:1.8}
+.btn{display:inline-block;margin-top:25px;padding:13px 30px;border:1px solid #d8b45c;color:#d8b45c;text-decoration:none;transition:.4s}
+.btn:hover{background:#d8b45c;color:black;box-shadow:0 0 25px #d8b45c}
+section{padding:65px 7%;text-align:center}
+h2{color:#e5c77a;font-size:30px;margin-bottom:15px}
+.sub{color:#999;margin-bottom:30px;line-height:1.7}
+.search{width:100%;max-width:500px;padding:15px;border:1px solid #9b7935;background:#111;color:white;border-radius:8px;margin:15px auto 30px;outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{padding:25px 18px;border:1px solid #55421d;background:linear-gradient(145deg,#17130b,#080808);border-radius:12px;transition:.4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 0 25px #71551e}
+.card h3{color:#e5c77a;margin:12px 0}
+.card p{color:#aaa;font-size:14px;line-height:1.6}
+.card a{display:inline-block;color:#e5c77a;margin-top:15px;text-decoration:none;border-bottom:1px solid #e5c77a;padding-bottom:4px}
+.icon{font-size:35px}
+.about{color:#aaa;max-width:650px;margin:auto;line-height:2}
+.tip{border-left:3px solid #d8b45c;text-align:left}
+footer{padding:30px;text-align:center;border-top:1px solid #55421d;color:#d8b45c;line-height:2}
+@keyframes appear{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
 </style>
 </head>
 
 <body>
 
 <nav>
-  <div class="logo">PRINCE.</div>
-  <div>
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
-  </div>
+<div class="logo">PRINCE.</div>
+<div>
+<a href="#home">HOME</a>
+<a href="#tools">AI TOOLS</a>
+<a href="#tips">TECH TIPS</a>
+<a href="#about">ABOUT</a>
+</div>
 </nav>
 
 <div class="hero" id="home">
-  <small>WELCOME TO MY WORLD</small>
-  <h1>PRINCE SINGH</h1>
-  <p>DREAM BIG. THINK DIFFERENT. CREATE YOUR FUTURE.</p>
-  <a href="#about" class="btn">EXPLORE MORE</a>
+<small>WELCOME TO THE FUTURE</small>
+<h1>PRINCE TECH HUB</h1>
+<p>EXPLORE AI • DISCOVER TECHNOLOGY • LEARN SOMETHING NEW</p>
+<a href="#tools" class="btn">EXPLORE AI TOOLS</a>
 </div>
 
+<section id="tools">
+<h2>AI TOOLS HUB</h2>
+<p class="sub">Discover powerful AI tools for your daily life.</p>
+
+<input class="search" id="search" type="text"
+placeholder="Search AI tools..." oninput="searchTools()">
+
+<div class="grid" id="toolGrid">
+
+<div class="card tool">
+<div class="icon">🤖</div>
+<h3>ChatGPT</h3>
+<p>AI assistant for writing, learning, ideas and questions.</p>
+<a href="https://chatgpt.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">✨</div>
+<h3>Google Gemini</h3>
+<p>Explore Google's AI assistant and smart features.</p>
+<a href="https://gemini.google.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">🎨</div>
+<h3>Canva AI</h3>
+<p>Create beautiful designs, presentations and graphics.</p>
+<a href="https://www.canva.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">🖼️</div>
+<h3>Adobe Firefly</h3>
+<p>Create and edit images with generative AI.</p>
+<a href="https://firefly.adobe.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">🎬</div>
+<h3>Runway</h3>
+<p>Explore AI-powered video creation and editing.</p>
+<a href="https://runwayml.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">🎙️</div>
+<h3>ElevenLabs</h3>
+<p>AI voice generation and audio tools.</p>
+<a href="https://elevenlabs.io/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">🔍</div>
+<h3>Perplexity</h3>
+<p>AI-powered search and research assistant.</p>
+<a href="https://www.perplexity.ai/" target="_blank">Explore Tool ↗</a>
+</div>
+
+<div class="card tool">
+<div class="icon">💻</div>
+<h3>GitHub</h3>
+<p>Discover coding projects and developer tools.</p>
+<a href="https://github.com/" target="_blank">Explore Tool ↗</a>
+</div>
+
+</div>
+</section>
+
+<section id="tips">
+<h2>TECH TIPS</h2>
+<p class="sub">Learn something useful about technology.</p>
+<div class="grid">
+<div class="card tip">
+<h3>🔐 Online Safety</h3>
+<p>Never share your OTP, password or banking PIN with anyone.</p>
+</div>
+<div class="card tip">
+<h3>📱 Smartphone Tips</h3>
+<p>Keep your phone updated and install apps only from trusted sources.</p>
+</div>
+<div class="card tip">
+<h3>🤖 AI Learning</h3>
+<p>Learn how to write better prompts to get useful AI results.</p>
+</div>
+</div>
+</section>
+
 <section id="about">
-  <h2>ABOUT ME</h2>
-  <p class="about">
-    I am Prince Singh, a passionate and ambitious individual
-    who loves technology, creativity and innovation.
-    I believe in learning new things, thinking beyond limits
-    and creating my own identity.
-  </p>
+<h2>ABOUT PRINCE</h2>
+<p class="about">
+I am Prince Singh. I love technology, artificial intelligence,
+creativity and innovation. My mission is to explore new technology
+and share useful digital resources with everyone.
+</p>
 </section>
 
 <section>
-  <h2>MY VISION</h2>
-  <div class="card">
-    <h3 style="color:#d8b45c">DREAM • CREATE • INSPIRE</h3>
-    <p style="color:#aaa;margin-top:20px">
-      Turning imagination into reality.
-    </p>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>CONNECT WITH ME</h2>
-  <a class="btn" href="https://www.instagram.com/_prince__rajput09/" target="_blank">INSTAGRAM</a>
+<h2>CONNECT WITH ME</h2>
+<a class="btn" href="https://www.instagram.com/_prince__rajput09/" target="_blank">INSTAGRAM ↗</a>
 </section>
 
 <footer>
-  © 2026 PRINCE SINGH | ALL RIGHTS RESERVED
+© 2026 PRINCE TECH HUB<br>
+Created with passion by PRINCE SINGH
 </footer>
+
+<script>
+function searchTools(){
+ let value=document.getElementById("search").value.toLowerCase();
+ let cards=document.querySelectorAll(".tool");
+ cards.forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(value)?"block":"none";
+ });
+}
+</script>
 
 </body>
 </html>
