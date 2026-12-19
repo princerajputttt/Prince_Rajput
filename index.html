@@ -1,267 +1,429 @@
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prince Singh | Official Website</title>
+<meta name="description" content="Welcome to the official personal website of Prince Singh.">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html{
+scroll-behavior:smooth;
 }
 
-body {
-  background:
-    radial-gradient(ellipse at 50% 15%, #382b18 0%, #101010 45%, #050505 100%);
-  color: white;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
+body{
+background:
+radial-gradient(ellipse at 50% 10%,#382b18 0%,#101010 45%,#050505 100%);
+color:#fff;
+font-family:Arial,sans-serif;
+min-height:100vh;
 }
 
-/* Liquid Glass Header */
-header {
-  position: sticky;
-  top: 12px;
-  z-index: 100;
-  margin: 12px 4%;
-  padding: 18px 4%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border: 1px solid #ffffff25;
-  border-radius: 22px;
-  background: rgba(255,255,255,0.08);
-  backdrop-filter: blur(25px) saturate(180%);
-  -webkit-backdrop-filter: blur(25px) saturate(180%);
-  box-shadow: 0 8px 35px #0008, inset 0 1px 1px #ffffff30;
+/* GLASS HEADER */
+
+header{
+position:sticky;
+top:12px;
+z-index:100;
+margin:12px 4%;
+padding:18px 4%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border:1px solid #ffffff30;
+border-radius:22px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(25px) saturate(180%);
+-webkit-backdrop-filter:blur(25px) saturate(180%);
+box-shadow:0 8px 35px #0008,inset 0 1px 1px #ffffff30;
 }
 
-.logo {
-  font-size: 22px;
-  color: #e8bd67;
-  font-weight: bold;
-  letter-spacing: 2px;
+.logo{
+font-size:22px;
+color:#e8bd67;
+font-weight:bold;
+letter-spacing:2px;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 13px;
-  transition: .3s;
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:13px;
+transition:.3s;
 }
 
-nav a:hover {
-  color: #e8bd67;
+nav a:hover{
+color:#e8bd67;
 }
 
-/* Hero */
-.hero {
-  min-height: 88vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 40px 20px;
+/* HERO */
+
+.hero{
+min-height:88vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px 20px;
+background:radial-gradient(ellipse at center,#282016 0%,transparent 70%);
 }
 
-.profile {
-  width: 175px;
-  height: 175px;
-  border-radius: 50%;
-  border: 3px solid #e8bd67;
-  object-fit: cover;
-  box-shadow: 0 0 40px #d5a94d66;
+.profile{
+width:175px;
+height:175px;
+border-radius:50%;
+border:3px solid #e8bd67;
+object-fit:cover;
+box-shadow:0 0 40px #d5a94d66;
 }
 
-.tag {
-  color: #e8bd67;
-  letter-spacing: 4px;
-  font-size: 12px;
-  margin-top: 30px;
+.tag{
+color:#e8bd67;
+letter-spacing:4px;
+font-size:12px;
+margin-top:30px;
 }
 
-h1 {
-  font-size: clamp(42px,9vw,75px);
-  margin: 15px 0;
-  letter-spacing: 3px;
+h1{
+font-size:clamp(42px,9vw,75px);
+margin:15px 0;
+letter-spacing:3px;
 }
 
-h1 span, .heading span {
-  color: #e8bd67;
+h1 span,.heading span{
+color:#e8bd67;
 }
 
-.hero p {
-  color: #bbb;
-  max-width: 550px;
-  line-height: 1.8;
+.hero p{
+color:#bbb;
+max-width:550px;
+line-height:1.8;
 }
 
-/* Glass Buttons */
-.buttons {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin-top: 30px;
+/* GLASS BUTTONS */
+
+.buttons{
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:30px;
 }
 
-.btn {
-  padding: 14px 25px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 14px;
-  transition: .3s;
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
+.btn{
+padding:14px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:14px;
+transition:.3s;
+backdrop-filter:blur(15px);
+-webkit-backdrop-filter:blur(15px);
 }
 
-.gold {
-  background: linear-gradient(135deg,#f7d98d,#b98732);
-  color: #111;
-  box-shadow: 0 5px 25px #d5aa5544;
+.gold{
+background:linear-gradient(135deg,#f7d98d,#b98732);
+color:#111;
+box-shadow:0 5px 25px #d5aa5544;
 }
 
-.outline {
-  border: 1px solid #e8bd67aa;
-  background: rgba(255,255,255,.07);
-  color: #e8bd67;
+.outline{
+border:1px solid #e8bd67aa;
+background:rgba(255,255,255,.07);
+color:#e8bd67;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 30px #d5aa5555;
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 30px #d5aa5555;
 }
 
-/* Sections */
-section {
-  padding: 85px 8%;
-  text-align: center;
+/* SECTIONS */
+
+section{
+padding:85px 8%;
+text-align:center;
 }
 
-.heading {
-  font-size: 34px;
-  margin-bottom: 35px;
+.heading{
+font-size:34px;
+margin-bottom:35px;
 }
 
-.about {
-  max-width: 750px;
-  margin: auto;
-  padding: 35px;
-  color: #bbb;
-  line-height: 2;
-  font-size: 16px;
-  background: rgba(255,255,255,.055);
-  border: 1px solid #ffffff22;
-  border-radius: 25px;
-  backdrop-filter: blur(25px);
-  -webkit-backdrop-filter: blur(25px);
-  box-shadow: inset 0 1px 1px #ffffff20,
-              0 15px 40px #0005;
+/* ABOUT GLASS CARD */
+
+.about{
+max-width:750px;
+margin:auto;
+padding:35px;
+color:#bbb;
+line-height:2;
+font-size:16px;
+background:rgba(255,255,255,.055);
+border:1px solid #ffffff22;
+border-radius:25px;
+backdrop-filter:blur(25px);
+-webkit-backdrop-filter:blur(25px);
+box-shadow:inset 0 1px 1px #ffffff20,0 15px 40px #0005;
 }
 
-.about strong {
-  color: #e8bd67;
+.about strong{
+color:#e8bd67;
 }
 
-/* Social Glass Cards */
-.socials {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
+/* SOCIAL MEDIA */
+
+.socials{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
 }
 
-.socials a {
-  border: 1px solid #ffffff30;
-  background: rgba(255,255,255,.07);
-  padding: 16px 28px;
-  border-radius: 18px;
-  color: #e8bd67;
-  text-decoration: none;
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  transition: .3s;
+.socials a{
+border:1px solid #ffffff30;
+background:rgba(255,255,255,.07);
+padding:16px 28px;
+border-radius:18px;
+color:#e8bd67;
+text-decoration:none;
+backdrop-filter:blur(20px);
+-webkit-backdrop-filter:blur(20px);
+transition:.3s;
 }
 
-.socials a:hover {
-  background: #d5aa5540;
-  transform: translateY(-5px);
+.socials a:hover{
+background:#d5aa5540;
+transform:translateY(-5px);
 }
 
-/* Gallery Glass Frame */
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-  max-width: 950px;
-  margin: auto;
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+max-width:950px;
+margin:auto;
 }
 
-.gallery img {
-  width: 100%;
-  height: 240px;
-  object-fit: cover;
-  padding: 5px;
-  border-radius: 18px;
-  border: 1px solid #ffffff35;
-  background: rgba(255,255,255,.08);
-  box-shadow: 0 10px 30px #0008;
-  transition: .4s;
+.gallery img{
+width:100%;
+height:240px;
+object-fit:cover;
+padding:5px;
+border-radius:18px;
+border:1px solid #ffffff35;
+background:rgba(255,255,255,.08);
+box-shadow:0 10px 30px #0008;
+transition:.4s;
 }
 
-.gallery img:hover {
-  transform: scale(1.04);
-  box-shadow: 0 10px 35px #d5aa5544;
+.gallery img:hover{
+transform:scale(1.04);
+box-shadow:0 10px 35px #d5aa5544;
 }
 
-/* Contact */
-.contact p {
-  color: #bbb;
-  margin: 15px;
+/* CONTACT */
+
+.contact p{
+color:#bbb;
+margin:15px;
 }
 
-/* Footer */
-footer {
-  border-top: 1px solid #ffffff25;
-  background: rgba(255,255,255,.04);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  text-align: center;
-  padding: 30px;
-  color: #999;
-  font-size: 13px;
+/* FOOTER */
+
+footer{
+border-top:1px solid #ffffff25;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(20px);
+-webkit-backdrop-filter:blur(20px);
+text-align:center;
+padding:30px;
+color:#999;
+font-size:13px;
 }
 
-/* Mobile */
-@media(max-width:600px) {
-  header {
-    padding: 16px 12px;
-    flex-direction: column;
-    gap: 15px;
-    margin: 10px 3%;
-  }
+/* MOBILE RESPONSIVE */
 
-  nav a {
-    margin: 0 7px;
-    font-size: 12px;
-  }
+@media(max-width:600px){
 
-  .gallery {
-    grid-template-columns: repeat(2,1fr);
-    gap: 12px;
-  }
-
-  .gallery img {
-    height: 180px;
-  }
-
-  section {
-    padding: 65px 6%;
-  }
-
-  .about {
-    padding: 22px;
-  }
+header{
+padding:16px 12px;
+flex-direction:column;
+gap:15px;
+margin:10px 3%;
 }
+
+nav a{
+margin:0 7px;
+font-size:12px;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.gallery img{
+height:180px;
+}
+
+section{
+padding:65px 6%;
+}
+
+.about{
+padding:22px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">PRINCE SINGH</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+<img class="profile" src="prince-01.jpg" alt="Prince Singh">
+
+<div class="tag">WELCOME TO MY WORLD</div>
+
+<h1>PRINCE <span>SINGH</span></h1>
+
+<p>Dream Big. Stay Humble. Keep Growing.</p>
+
+<div class="buttons">
+
+<a class="btn gold" href="tel:+916392654997">Contact Me</a>
+
+<a class="btn outline" href="https://wa.me/916392654997">WhatsApp</a>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="heading">About <span>Me</span></h2>
+
+<div class="about">
+
+<p>Hey! I'm <strong>Prince Singh</strong>, a passionate dreamer, technology enthusiast, and a person who believes in learning something new every day.</p>
+
+<br>
+
+<p>I love exploring technology, discovering new ideas, and turning my dreams into reality. I believe in hard work, self-growth, and creating my own identity.</p>
+
+<br>
+
+<p>I'm on a journey to learn, grow, inspire, and achieve something meaningful in life.</p>
+
+<br>
+
+<strong>Dream Big. Stay Humble. Keep Growing. 🚀</strong>
+
+</div>
+
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section>
+
+<h2 class="heading">My <span>Social Media</span></h2>
+
+<div class="socials">
+
+<a href="https://www.instagram.com/_prince__rajput09/" target="_blank">Instagram ↗</a>
+
+<a href="https://wa.me/916392654997" target="_blank">WhatsApp ↗</a>
+
+<a href="#contact">Facebook</a>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="heading">My <span>Gallery</span></h2>
+
+<div class="gallery">
+
+<img src="prince-01.jpg" alt="Prince photo 1">
+<img src="prince-02.jpg" alt="Prince photo 2">
+<img src="prince-03.jpg" alt="Prince photo 3">
+<img src="prince-04.jpg" alt="Prince photo 4">
+<img src="prince-05.jpg" alt="Prince photo 5">
+<img src="prince-06.jpg" alt="Prince photo 6">
+<img src="prince-07.jpg" alt="Prince photo 7">
+<img src="prince-08.jpg" alt="Prince photo 8">
+<img src="prince-09.jpg" alt="Prince photo 9">
+<img src="prince-10.jpg" alt="Prince photo 10">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="heading">Get In <span>Touch</span></h2>
+
+<p>Let's connect and create something amazing!</p>
+
+<div class="buttons">
+
+<a class="btn gold" href="tel:+916392654997">Call Me</a>
+
+<a class="btn outline" href="https://wa.me/916392654997">Message Me</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 PRINCE SINGH | All Rights Reserved</p>
+
+<p style="margin-top:10px">Made with ❤️</p>
+
+</footer>
+
+</body>
+</html>
