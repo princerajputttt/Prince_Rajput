@@ -1,230 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PRINCE TECH HUB</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meri Animated Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{background:#070707;color:white;font-family:Arial,sans-serif}
-nav{background:#0b0b0b;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:1px solid #b38b3c}
-.logo{font-size:23px;font-weight:bold;color:#e5c77a;letter-spacing:2px}
-nav a{color:white;text-decoration:none;font-size:13px;margin:7px}
-nav a:hover{color:#e5c77a}
-.hero{min-height:570px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:35px 15px;background:linear-gradient(#0009,#000b),url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600') center/cover}
-.hero h1{font-size:clamp(38px,8vw,85px);color:#e5c77a;text-shadow:0 0 25px #a77b2d;margin:20px 0}
-.hero p{color:#ddd;line-height:1.8}
-.hero small{color:#e5c77a;letter-spacing:5px}
-.btn{display:inline-block;padding:13px 27px;border:1px solid #e5c77a;color:#e5c77a;text-decoration:none;margin-top:22px;transition:.3s}
-.btn:hover{background:#e5c77a;color:black}
-section{padding:65px 6%;text-align:center}
-h2{color:#e5c77a;font-size:30px;margin-bottom:12px}
-.sub{color:#aaa;margin:12px auto 30px;line-height:1.7}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:linear-gradient(145deg,#19160f,#0c0c0c);border:1px solid #55421d;border-radius:13px;overflow:hidden;transition:.4s}
-.card:hover{transform:translateY(-7px);box-shadow:0 0 25px #8a682c}
-.card img.photo{width:100%;height:155px;object-fit:cover}
-.card-content{padding:20px}
-.card h3{color:#e5c77a;margin-bottom:10px}
-.card p{color:#aaa;font-size:14px;line-height:1.7}
-.card a{display:inline-block;color:#e5c77a;text-decoration:none;margin-top:16px;border-bottom:1px solid #e5c77a;padding-bottom:5px}
-.brand-logo{height:65px;display:flex;justify-content:center;align-items:center;padding:12px}
-.brand-logo img{max-width:125px;max-height:48px;object-fit:contain}
-.search{width:100%;max-width:500px;padding:14px;background:#171717;color:white;border:1px solid #9b7935;border-radius:8px;margin:20px auto;outline:none}
-.banner{padding:35px 20px;border:1px solid #9b7935;border-radius:15px;background:linear-gradient(120deg,#261b08,#090909);margin:25px auto;max-width:850px}
-.banner img{width:100%;max-height:230px;object-fit:cover;border-radius:10px;margin:15px 0}
-.banner p{color:#ccc;line-height:1.8}
-footer{background:#0c0c0c;text-align:center;padding:35px;color:#d8b45c;border-top:1px solid #55421d;line-height:2}
-@media(max-width:600px){
-nav{justify-content:center}
-nav div:last-child{text-align:center}
-nav a{font-size:11px;margin:5px}
-section{padding:50px 5%}
-}
-</style>
-</head>
+        body {
+            color: #fff;
+            background: #0f172a;
+            overflow-x: hidden;
+        }
 
-<body>
+        /* Animated Background */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(-45deg, #0f172a, #1e1b4b, #312e81, #0f766e);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+        }
 
-<nav>
-<div class="logo">PRINCE.</div>
-<div>
-<a href="#home">HOME</a>
-<a href="#ai">AI TOOLS</a>
-<a href="#shopping">SHOPPING</a>
-<a href="#kamal">YOJANA</a>
-<a href="#about">ABOUT</a>
-</div>
-</nav>
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
 
-<!-- HOME -->
-<div class="hero" id="home">
-<small>WELCOME TO THE DIGITAL WORLD</small>
-<h1>PRINCE TECH HUB</h1>
-<p>TECHNOLOGY • AI • SHOPPING • DIGITAL SERVICES</p>
-<a href="#ai" class="btn">EXPLORE NOW</a>
-</div>
+        /* Floating Glowing Orbs */
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            z-index: -1;
+            animation: float 8s ease-in-out infinite alternate;
+        }
 
-<!-- AI TOOLS -->
-<section id="ai">
-<h2>🤖 AI TOOLS HUB</h2>
-<p class="sub">Discover powerful Artificial Intelligence tools.</p>
-<input class="search" id="aiSearch" placeholder="Search AI tools..." oninput="filterCards('aiSearch','aiCard')">
+        .orb-1 {
+            width: 300px;
+            height: 300px;
+            background: #38bdf8;
+            top: 10%;
+            left: 10%;
+        }
 
-<div class="grid">
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600" alt="AI technology">
-<div class="card-content">
-<h3>ChatGPT</h3><p>AI assistant for writing, learning and creativity.</p>
-<a href="https://chatgpt.com/" target="_blank">OPEN CHATGPT ↗</a>
-</div></div>
+        .orb-2 {
+            width: 250px;
+            height: 250px;
+            background: #a855f7;
+            bottom: 15%;
+            right: 10%;
+            animation-delay: 2s;
+        }
 
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1675557009875-436f8e4b4e3e?w=600" alt="Artificial intelligence">
-<div class="card-content">
-<h3>Google Gemini</h3><p>Google's AI assistant for ideas and research.</p>
-<a href="https://gemini.google.com/" target="_blank">OPEN GEMINI ↗</a>
-</div></div>
+        @keyframes float {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(40px, -40px) scale(1.1); }
+        }
 
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600" alt="Design">
-<div class="card-content">
-<h3>Canva</h3><p>Create posters, presentations and graphics.</p>
-<a href="https://www.canva.com/" target="_blank">OPEN CANVA ↗</a>
-</div></div>
+        /* Header / Navbar */
+        header {
 
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=600" alt="Digital art">
-<div class="card-content">
-<h3>Adobe Firefly</h3><p>Explore AI image creation and editing.</p>
-<a href="https://firefly.adobe.com/" target="_blank">OPEN FIREFLY ↗</a>
-</div></div>
-
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600" alt="Video production">
-<div class="card-content">
-<h3>Runway</h3><p>Discover AI video generation tools.</p>
-<a href="https://runwayml.com/" target="_blank">OPEN RUNWAY ↗</a>
-</div></div>
-
-<div class="card aiCard">
-<img class="photo" src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600" alt="Audio recording">
-<div class="card-content">
-<h3>ElevenLabs</h3><p>Explore AI voice and audio generation.</p>
-<a href="https://elevenlabs.io/" target="_blank">OPEN ELEVENLABS ↗</a>
-</div></div>
-</div>
-</section>
-
-<!-- SHOPPING -->
-<section id="shopping">
-<h2>🛍️ SHOPPING HUB</h2>
-<p class="sub">Popular online shopping platforms in India.</p>
-<input class="search" id="shopSearch" placeholder="Search shopping apps..." oninput="filterCards('shopSearch','shopCard')">
-
-<div class="grid">
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/amazon/FFFFFF" alt="Amazon logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=600" alt="Online shopping">
-<div class="card-content"><h3>Amazon</h3><p>Electronics, fashion and everything.</p><a href="https://www.amazon.in/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/flipkart/FFFFFF" alt="Flipkart logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600" alt="Shopping">
-<div class="card-content"><h3>Flipkart</h3><p>Mobiles, electronics and more.</p><a href="https://www.flipkart.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/meesho/FFFFFF" alt="Meesho logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Fashion shopping">
-<div class="card-content"><h3>Meesho</h3><p>Fashion and affordable products.</p><a href="https://www.meesho.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/myntra/FFFFFF" alt="Myntra logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Fashion">
-<div class="card-content"><h3>Myntra</h3><p>Fashion, clothing and footwear.</p><a href="https://www.myntra.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/ajio/FFFFFF" alt="AJIO logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600" alt="Clothing store">
-<div class="card-content"><h3>AJIO</h3><p>Fashion and lifestyle products.</p><a href="https://www.ajio.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/nykaa/FFFFFF" alt="Nykaa logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" alt="Beauty products">
-<div class="card-content"><h3>Nykaa</h3><p>Beauty and personal care.</p><a href="https://www.nykaa.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/jiomart/FFFFFF" alt="JioMart logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" alt="Groceries">
-<div class="card-content"><h3>JioMart</h3><p>Groceries and daily essentials.</p><a href="https://www.jiomart.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/croma/FFFFFF" alt="Croma logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600" alt="Electronics">
-<div class="card-content"><h3>Croma</h3><p>Mobiles and electronic products.</p><a href="https://www.croma.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/tatacliq/FFFFFF" alt="Tata Cliq logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=600" alt="Shopping store">
-<div class="card-content"><h3>Tata CLiQ</h3><p>Fashion and lifestyle shopping.</p><a href="https://www.tatacliq.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-<div class="card shopCard">
-<div class="brand-logo"><img src="https://cdn.simpleicons.org/bigbasket/FFFFFF" alt="BigBasket logo"></div>
-<img class="photo" src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" alt="Grocery shopping">
-<div class="card-content"><h3>BigBasket</h3><p>Online grocery shopping.</p><a href="https://www.bigbasket.com/" target="_blank">SHOP NOW ↗</a></div></div>
-
-</div>
-</section>
-
-<!-- CM KAMAL YOJANA -->
-<section id="kamal">
-<h2>🌸 CM KAMAL YOJANA</h2>
-<p class="sub">Government Scheme Information</p>
-
-<div class="banner">
-<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000" alt="Government services information">
-<h3 style="color:#e5c77a;margin:15px">CM KAMAL YOJANA</h3>
-<p>योजना से जुड़ी जानकारी, पात्रता और आवेदन की जानकारी के लिए आधिकारिक सरकारी पोर्टल देखें।</p>
-<a class="btn" href="https://cmkamal.up.gov.in/" target="_blank">OFFICIAL PORTAL ↗</a>
-</div>
-<p style="color:#aaa;font-size:12px">किसी भी आवेदन से पहले सरकारी पोर्टल पर योजना की जानकारी और पात्रता की पुष्टि करें।</p>
-</section>
-
-<!-- TECH TIPS -->
-<section id="tips">
-<h2>💡 TECH TIPS</h2>
-<p class="sub">Learn something new every day.</p>
-<div class="grid">
-<div class="card"><img class="photo" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600" alt="Cyber security"><div class="card-content"><h3>Cyber Security</h3><p>Never share your OTP or banking password.</p></div></div>
-<div class="card"><img class="photo" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Smartphone"><div class="card-content"><h3>Mobile Tips</h3><p>Keep your smartphone and apps updated.</p></div></div>
-<div class="card"><img class="photo" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600" alt="Technology"><div class="card-content"><h3>Learn Technology</h3><p>Discover new technology and digital skills.</p></div></div>
-</div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-<h2>ABOUT PRINCE</h2>
-<p class="sub">I am Prince Singh. I love technology, AI, creativity and innovation. My mission is to explore new technology and share useful digital resources with everyone.</p>
-<a class="btn" href="https://www.instagram.com/_prince__rajput09/" target="_blank">FOLLOW ON INSTAGRAM ↗</a>
-</section>
-
-<footer>
-<h3>PRINCE TECH HUB</h3>
-<p>Technology • AI • Shopping • Digital World</p>
-<p>© 2026 PRINCE SINGH | All Rights Reserved</p>
-</footer>
-
-<script>
-function filterCards(inputId,cardClass){
-let value=document.getElementById(inputId).value.toLowerCase();
-document.querySelectorAll('.'+cardClass).forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(value)?'':'none';
-});
-}
-</script>
-
-</body>
-</html>
+          
