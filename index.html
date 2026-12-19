@@ -1,123 +1,192 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prince Singh | Official Website</title>
-<meta name="description" content="Welcome to the official personal website of Prince Singh.">
+<title>PRINCE SINGH | Official</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#080808;color:#fff;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
-.logo{font-size:22px;color:#e8bd67;font-weight:bold;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:13px}
-nav a:hover{color:#e8bd67}
-.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;background:radial-gradient(ellipse at center,#282016 0%,#080808 65%)}
-.profile{width:175px;height:175px;border-radius:50%;border:4px solid #d5a94d;object-fit:cover;box-shadow:0 0 35px #d5a94d55}
-.tag{color:#e8bd67;letter-spacing:4px;font-size:12px;margin-top:30px}
-h1{font-size:clamp(42px,9vw,75px);margin:15px 0;letter-spacing:3px}
-h1 span{color:#e8bd67}
-.hero p{color:#bbb;max-width:550px;line-height:1.8}
-.buttons{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:30px}
-.btn{padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
-.gold{background:#d5aa55;color:#111}
-.outline{border:1px solid #d5aa55;color:#e8bd67}
-section{padding:85px 8%;text-align:center}
-.heading{font-size:34px;margin-bottom:35px}
-.heading span{color:#e8bd67}
-.about{max-width:750px;margin:auto;color:#bbb;line-height:2;font-size:16px}
-.about strong{color:#e8bd67}
-.socials{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
-.socials a{border:1px solid #72572d;padding:15px 25px;border-radius:12px;color:#e8bd67;text-decoration:none}
-.socials a:hover{background:#d5aa55;color:#111}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;max-width:950px;margin:auto}
-.gallery img{width:100%;height:240px;object-fit:cover;border-radius:12px;border:1px solid #49391f;transition:.3s}
-.gallery img:hover{transform:scale(1.03)}
-.contact p{color:#bbb;margin:15px}
-footer{border-top:1px solid #292929;text-align:center;padding:30px;color:#999;font-size:13px}
-@media(max-width:600px){
-header{padding:18px 5%;flex-direction:column;gap:15px}
-nav a{margin:0 8px}
-.gallery{grid-template-columns:repeat(2,1fr)}
-.gallery img{height:180px}
-section{padding:65px 6%}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 8%;
+  align-items: center;
+  border-bottom: 1px solid #9b7935;
+}
+
+.logo {
+  color: #d8b45c;
+  font-size: 23px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 15px;
+  background: radial-gradient(circle, #29200e, #050505 65%);
+}
+
+.hero small {
+  color: #d8b45c;
+  letter-spacing: 7px;
+  animation: fade 2s ease;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 10vw, 100px);
+  color: #e5c77a;
+  letter-spacing: 5px;
+  margin: 25px 0;
+  text-shadow: 0 0 30px #b58b3b;
+  animation: appear 2s ease;
+}
+
+.hero p {
+  color: #aaa;
+  letter-spacing: 2px;
+  animation: fade 3s ease;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 15px 35px;
+  border: 1px solid #d8b45c;
+  color: #d8b45c;
+  text-decoration: none;
+  transition: .4s;
+}
+
+.btn:hover {
+  background: #d8b45c;
+  color: black;
+  box-shadow: 0 0 30px #d8b45c;
+}
+
+section {
+  padding: 90px 10%;
+  text-align: center;
+}
+
+h2 {
+  color: #d8b45c;
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.about {
+  color: #aaa;
+  line-height: 2;
+  max-width: 650px;
+  margin: auto;
+}
+
+.card {
+  margin: 25px auto;
+  max-width: 500px;
+  padding: 40px 20px;
+  border: 1px solid #55421d;
+  background: linear-gradient(145deg, #17130b, #080808);
+  transition: .5s;
+}
+
+.card:hover {
+  transform: perspective(700px) rotateY(5deg) translateY(-10px);
+  box-shadow: 0 0 35px #71551e;
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  border-top: 1px solid #55421d;
+  color: #d8b45c;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 </style>
 </head>
+
 <body>
 
-<header>
-<div class="logo">PRINCE SINGH</div>
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#gallery">Gallery</a>
-<a href="#contact">Contact</a>
+  <div class="logo">PRINCE.</div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </div>
 </nav>
-</header>
 
 <div class="hero" id="home">
-<img class="profile" src="prince-01.jpg" alt="Prince Singh">
-<div class="tag">WELCOME TO MY WORLD</div>
-<h1>PRINCE <span>SINGH</span></h1>
-<p>Dream Big. Stay Humble. Keep Growing.</p>
-<div class="buttons">
-<a class="btn gold" href="tel:+916392654997">Contact Me</a>
-<a class="btn outline" href="https://wa.me/916392654997">WhatsApp</a>
-</div>
+  <small>WELCOME TO MY WORLD</small>
+  <h1>PRINCE SINGH</h1>
+  <p>DREAM BIG. THINK DIFFERENT. CREATE YOUR FUTURE.</p>
+  <a href="#about" class="btn">EXPLORE MORE</a>
 </div>
 
 <section id="about">
-<h2 class="heading">About <span>Me</span></h2>
-<div class="about">
-<p>Hey! I'm <strong>Prince Singh</strong>, a passionate dreamer, technology enthusiast, and a person who believes in learning something new every day.</p>
-<br>
-<p>I love exploring technology, discovering new ideas, and turning my dreams into reality. I believe in hard work, self-growth, and creating my own identity.</p>
-<br>
-<p>I'm on a journey to learn, grow, inspire, and achieve something meaningful in life.</p>
-<br>
-<strong>Dream Big. Stay Humble. Keep Growing. 🚀</strong>
-</div>
+  <h2>ABOUT ME</h2>
+  <p class="about">
+    I am Prince Singh, a passionate and ambitious individual
+    who loves technology, creativity and innovation.
+    I believe in learning new things, thinking beyond limits
+    and creating my own identity.
+  </p>
 </section>
 
 <section>
-<h2 class="heading">My <span>Social Media</span></h2>
-<div class="socials">
-<a href="https://www.instagram.com/_prince__rajput09/" target="_blank">Instagram ↗</a>
-<a href="https://wa.me/916392654997" target="_blank">WhatsApp ↗</a>
-<a href="#contact">Facebook</a>
-</div>
+  <h2>MY VISION</h2>
+  <div class="card">
+    <h3 style="color:#d8b45c">DREAM • CREATE • INSPIRE</h3>
+    <p style="color:#aaa;margin-top:20px">
+      Turning imagination into reality.
+    </p>
+  </div>
 </section>
 
-<section id="gallery">
-<h2 class="heading">My <span>Gallery</span></h2>
-<div class="gallery">
-<img src="prince-01.jpg" alt="Prince photo 1">
-<img src="prince-02.jpg" alt="Prince photo 2">
-<img src="prince-03.jpg" alt="Prince photo 3">
-<img src="prince-04.jpg" alt="Prince photo 4">
-<img src="prince-05.jpg" alt="Prince photo 5">
-<img src="prince-06.jpg" alt="Prince photo 6">
-<img src="prince-07.jpg" alt="Prince photo 7">
-<img src="prince-08.jpg" alt="Prince photo 8">
-<img src="prince-09.jpg" alt="Prince photo 9">
-<img src="prince-10.jpg" alt="Prince photo 10">
-</div>
-</section>
-
-<section class="contact" id="contact">
-<h2 class="heading">Get In <span>Touch</span></h2>
-<p>Let's connect and create something amazing!</p>
-<div class="buttons">
-<a class="btn gold" href="tel:+916392654997">Call Me</a>
-<a class="btn outline" href="https://wa.me/916392654997">Message Me</a>
-</div>
+<section id="contact">
+  <h2>CONNECT WITH ME</h2>
+  <a class="btn" href="https://www.instagram.com/_prince__rajput09/" target="_blank">INSTAGRAM</a>
 </section>
 
 <footer>
-<p>© 2026 PRINCE SINGH | All Rights Reserved</p>
-<p style="margin-top:10px">Made with ❤️</p>
+  © 2026 PRINCE SINGH | ALL RIGHTS RESERVED
 </footer>
 
 </body>
